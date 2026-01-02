@@ -1,0 +1,21 @@
+.card-container{
+    padding:10px;
+    border-radius: 14px;
+    width: 100px;
+    border: 2px solid rgb(55, 55, 201)  ;  
+}
+
+#card-img{
+    width:50%;
+    height:100px;
+    object-fit:content;
+    border-radius: 15px;
+    border: 2px solid black;
+    
+}
+
+.card-container button{
+    padding: 7px 14px;
+    border-radius: 10px 12px;
+    background-color: dodgerblue;
+}
